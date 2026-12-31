@@ -1,2 +1,7 @@
 node_modules/
 *.backup-*.json
+.env
+.env.*
+*.local.json
+*.local.json5
+coverage/
