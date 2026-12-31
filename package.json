@@ -1,12 +1,24 @@
 {
   "name": "openclaw-setup-wizard",
-  "version": "1.2.0",
-  "description": "Fully automated OpenClaw setup. Detects GPU, picks models, writes config, pulls models, launches gateway. Zero questions. Never breaks existing setups.",
+  "version": "2.0.0-beta.1",
+  "private": true,
+  "description": "Read-only, local-first OpenClaw setup planning and readiness review (experimental source beta; Linux fixture-tested)",
   "type": "module",
   "bin": {
     "openclaw-setup": "./src/index.js"
   },
-  "keywords": ["openclaw", "setup", "wizard", "ollama", "local-llm", "gpu", "auto-install"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "openclaw",
+    "setup",
+    "wizard",
+    "ollama",
+    "local-llm",
+    "gpu",
+    "read-only"
+  ],
   "author": "MetadataKing",
   "license": "MIT",
   "repository": {
@@ -14,6 +26,16 @@
     "url": "https://github.com/MetadataKing/openclaw-setup-wizard"
   },
   "engines": {
-    "node": ">=18"
-  }
+    "node": ">=24 <25"
+  },
+  "files": [
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md"
+  ]
 }

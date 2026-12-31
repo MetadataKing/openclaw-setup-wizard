@@ -1,0 +1,10 @@
+{
+  // Synthetic values only: deliberately selected legacy native endpoint suffix.
+  agents: { defaults: { model: { primary: 'ollama/example-fixture:latest', fallbacks: ['example/alternate-fixture'] } } },
+  models: {
+    providers: {
+      ollama: { api: 'ollama', baseUrl: 'http://127.0.0.1:11434/v1', apiKey: 'example-fixture-not-real', models: [{id: 'example-fixture:latest', contextWindow: 32768}] },
+    },
+  },
+  gateway: { bind: 'loopback', mode: 'local', auth: { mode: 'token', token: 'example-fixture-fake-token-not-real' } },
+}
